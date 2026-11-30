@@ -1,16 +1,20 @@
 package Desafio.Screen.Sound.Musicas;
 
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
+@SpringBootApplication
+public class ScreenSoundMusicasApplication implements CommandLineRunner {
 
-import java.util.logging.LogManager;
+	public static void main(String[] args) {
+		SpringApplication.run(ScreenSoundMusicasApplication.class, args);
+	}
 
-@Desafio.Screen.Sound.Musicas.SpringBootApplication
-public class ScreenSoundMusicasApplication implements Desafio.Screen.Sound.Musicas.CommandLineRunner {
-
-
-
-	public static void main(String[] args){
-		Desafio.Screen.Sound.Musicas.SpringApplication.run(ScreenSoundMusicasApplication.class, args);
+	@Override
+	public void run(String... args) {
+		System.out.println("Screen Sound iniciado");
 	}
 
 }
+
