@@ -1,4 +1,4 @@
-package Services;
+package Desafio.Screen.Sound.Musicas.service;
 
 import com.theokanning.openai.completion.CompletionRequest;
 import com.theokanning.openai.service.OpenAiService;

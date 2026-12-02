@@ -1,12 +1,8 @@
-package Categorias;
+package Desafio.Screen.Sound.Musicas.dto;
 
 import com.fasterxml.jackson.annotation.JsonAlias;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
-
-public record Musicas(@JsonAlias("titulo") String titulo,
-                      @JsonAlias("descricao") String descricao
-
-) {
+public record DadosGenero(@JsonAlias("name") String nome) {
 }
